@@ -1,0 +1,32 @@
+# Build output
+bin/
+out/
+target/
+build/
+*.class
+
+# Runtime state saved by the app on exit (regenerated automatically)
+AppGuardada.txt
+report_*.txt
+
+# JVM crash logs
+hs_err_pid*.log
+
+# IDE / editor
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.toc
+*.out

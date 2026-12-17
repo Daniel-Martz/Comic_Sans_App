@@ -1,0 +1,64 @@
+COMIC SANS APP - QUICK START
+============================
+
+Desktop shop for comics, board games and collectible figures, with a
+second-hand exchange marketplace. Java 21 + Swing, MVC architecture.
+
+Full documentation (features, architecture, what each folder contains):
+see README.md.
+
+
+1. REQUIREMENTS
+---------------
+  - JDK 21 or newer
+  - Maven 3.8 or newer (or open the project in Eclipse / IntelliJ)
+
+
+2. RUN THE APP
+--------------
+  Always run from the repository root: images (src/assets/) and sample
+  data (txt/) are loaded with paths relative to the working directory.
+
+    mvn compile exec:java
+
+  Demo accounts:
+    Manager   gestor     / 123456
+    Employee  demo       / 123456
+    Customer  demoUser   / Passw0rd!!
+
+  On exit the app saves its state to AppGuardada.txt and restores it on the
+  next launch. Delete that file to start again from the demo data.
+
+
+3. RUN THE TESTS
+----------------
+    mvn test
+
+
+4. OTHER COMMANDS
+-----------------
+  Console demo of the domain model (no GUI):
+    mvn compile exec:java -Dexec.mainClass=modelo.main.Main
+
+  Build a runnable jar (run it from the repository root):
+    mvn package -DskipTests
+    java -jar target/comic-sans-app-1.0.0.jar
+
+
+5. WHERE THINGS ARE
+-------------------
+  src/app/            Entry point (App.java), seeds demo data
+  src/modelo/         Domain model + unit tests (in each "test" sub-package)
+  src/vista/          Swing windows and panels
+  src/controladores/  MVC controllers
+  src/assets/         Icons and product images
+  txt/                Sample bulk-load file and example statistics reports
+  docs/reports/       Requirements, design and test reports (PDF)
+  docs/diagrams/      UML class, sequence and state diagrams
+  docs/mockups/       UI mockups
+
+
+AUTHORS
+-------
+  Daniel Martinez Fernandez, Rodrigo Diaz-Reganon Urena, Matteo Artunedo Gonzalez
+  Universidad Autonoma de Madrid - Proyecto de Analisis y Diseno de Software
